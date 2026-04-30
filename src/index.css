@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00a884;
+  --color-primary-dark: #008f6f;
+  --color-bg-light: #efeae2;
+  --color-bg-dark: #111b21;
+  --color-panel-light: #ffffff;
+  --color-panel-dark: #202c33;
+  --color-hover-light: #f5f6f6;
+  --color-hover-dark: #2a3942;
+  --color-border-light: #e9edef;
+  --color-border-dark: #222d34;
+  --color-chat-sent-light: #d9fdd3;
+  --color-chat-sent-dark: #005c4b;
+  --color-chat-received-light: #ffffff;
+  --color-chat-received-dark: #202c33;
+  --color-text-primary-light: #111b21;
+  --color-text-primary-dark: #e9edef;
+  --color-text-secondary-light: #667781;
+  --color-text-secondary-dark: #8696a0;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+html, body {
+  @apply h-full w-full overflow-hidden antialiased;
+}
+
+#root {
+  @apply h-full w-full flex;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-black/20 dark:bg-white/20 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-black/30 dark:bg-white/30;
+}
